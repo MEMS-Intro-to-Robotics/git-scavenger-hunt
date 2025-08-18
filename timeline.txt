@@ -1,2 +1,3 @@
 alpha
-This line only appears in the past. FLAG{past-is-prologue}
+beta
+gamma

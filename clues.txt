@@ -1,0 +1,16 @@
+Welcome to the Git Scavenger Hunt!
+
+There are SIX flags to find. Record them in the order you discover them.
+
+Hints:
+1) Start with the history. Unusual commit messages sometimes hide secrets.
+2) Files change over time — older versions can contain… unexpected lines.
+3) Releases get tags. Some tags carry helpful messages.
+4) Not all work lands on the main line. Explore side quests (branches).
+5) Differences between branches can be revealing. Compare what diverged.
+6) Sometimes we add something and take it back. Reverts still tell stories.
+
+Useful commands: git log, git show, git checkout, git branch, git tag,
+git diff, git grep, git blame, and options like --oneline, --decorate, --follow, --grep.
+
+Good luck!
